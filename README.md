@@ -4,6 +4,7 @@ Página estática de links profissionais de Adriano Israel, voltada para consult
 
 ## Estrutura
 
+
 ```text
 .
 ├── index.html
@@ -14,6 +15,7 @@ Página estática de links profissionais de Adriano Israel, voltada para consult
 │       └── main.js
 └── README.md
 ```
+
 
 ## Desenvolvimento
 
